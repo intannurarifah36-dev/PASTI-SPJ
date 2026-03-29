@@ -1,0 +1,5 @@
+{
+  "name": "PASTI SPJ - Portal Akses Status Terintegrasi Informasi SPJ",
+  "description": "Sistem informasi terintegrasi untuk melacak status pencairan SPJ (GUP/TUP, LS Bendahara, LS Pihak Ketiga) dengan fitur dashboard, visualisasi alur, dan integrasi Google Sheets.",
+  "requestFramePermissions": []
+}
